@@ -11,19 +11,28 @@
 <body>
     <nav class="navbar">
         <div class="logo">
-            <i class="fa-solid fa-plane-departure"></i>
-            <span>Skylord</span>Holidays
+            <img src="logo.png" alt="Skylord Holidays Logo" class="brand-logo">
         </div>
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#packages">Packages</a></li>
             <li><a href="#features">Why Us</a></li>
+            <li class="mobile-only"><a href="#contact" class="btn btn-primary" style="display: inline-block;">Book Now</a></li>
         </ul>
-        <a href="#contact" class="btn btn-primary">Book Now</a>
+        <a href="#contact" class="btn btn-primary desktop-btn">Book Now</a>
+        <div class="mobile-menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
     </nav>
 
     <header class="hero">
+        <div class="hero-bg"></div>
         <div class="hero-overlay"></div>
+        
+        <div class="animated-bus-container">
+            <i class="fa-solid fa-bus-simple"></i>
+        </div>
+
         <div class="hero-content animate-on-scroll slide-up">
             <h2 class="subtitle">Thatvamasi</h2>
             <h1 class="title">ITS TIME TO <span>TRAVEL</span></h1>
@@ -148,16 +157,22 @@
                 <div class="contact-details">
                     <div class="contact-item">
                         <i class="fa-solid fa-phone"></i>
-                        <span>+91 8590958517</span>
+                        <span>+91 8590958517, +91 7907036737</span>
                     </div>
                     <div class="contact-item">
                         <i class="fa-solid fa-envelope"></i>
-                        <span>Helloskylordholidays03@gmail.com</span>
+                        <span>skylordholidaysofficial@gmail.com</span>
                     </div>
                 </div>
-                <div class="social-links">
-                    <a href="https://instagram.com/skylord_holidays" target="_blank" class="social-btn">
-                        <i class="fa-brands fa-instagram"></i> skylord_holidays
+                <div class="social-links" style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 20px;">
+                    <a href="https://www.instagram.com/sky_lordholidays?igsh=anJpN24xMzcwYWNy" target="_blank" class="social-btn instagram-btn">
+                        <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://www.facebook.com/share/1Crco1tbM1/" target="_blank" class="social-btn facebook-btn">
+                        <i class="fa-brands fa-facebook-f"></i> Facebook
+                    </a>
+                    <a href="https://youtube.com/@skylordholidays?si=ZqS662MKJkqhUGTx" target="_blank" class="social-btn youtube-btn">
+                        <i class="fa-brands fa-youtube"></i> YouTube
                     </a>
                 </div>
                 <p class="thank-you">Thank you for your kindness</p>
